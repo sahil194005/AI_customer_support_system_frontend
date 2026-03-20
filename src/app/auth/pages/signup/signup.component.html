@@ -1,0 +1,31 @@
+<div class="signup-page">
+  <section class="signup-card">
+    <p class="eyebrow">AI Support Platform</p>
+    <h1>Create your account</h1>
+    <p class="subtitle">Register and continue with customer or admin workflow.</p>
+
+    <form (ngSubmit)="onSubmit()" class="signup-form">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" type="text" [(ngModel)]="name" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" [(ngModel)]="email" required />
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" [(ngModel)]="password" required />
+
+      <label for="confirmPassword">Confirm Password</label>
+      <input id="confirmPassword" name="confirmPassword" type="password" [(ngModel)]="confirmPassword" required />
+
+      <p class="role-label">Choose account role</p>
+      <div class="role-switch">
+        <button type="button" [class.active]="role === 'customer'" (click)="role = 'customer'">Customer</button>
+        <button type="button" [class.active]="role === 'admin'" (click)="role = 'admin'">Admin</button>
+      </div>
+
+      <button class="submit-btn" type="submit" [disabled]="!canSubmit()">Create Account</button>
+      <p *ngIf="message" [class.error-text]="!success" [class.success-text]="success">{{ message }}</p>
+      <p class="switch-text">Already have an account? <a routerLink="/login">Sign in</a></p>
+    </form>
+  </section>
+</div>

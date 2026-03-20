@@ -1,0 +1,152 @@
+:host {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  background:
+    radial-gradient(700px 320px at 12% -8%, rgba(214, 225, 255, 0.8), transparent 72%),
+    radial-gradient(640px 420px at 94% 118%, rgba(208, 236, 255, 0.8), transparent 72%),
+    #f0f4ff;
+  padding: 1rem;
+}
+
+.signup-page {
+  width: 100%;
+  max-width: 460px;
+}
+
+.signup-card {
+  background: rgba(255, 255, 255, 0.93);
+  border: 1px solid #dbe4ff;
+  border-radius: 20px;
+  padding: 1.4rem;
+  box-shadow: 0 22px 45px rgba(37, 49, 99, 0.16);
+  backdrop-filter: blur(8px);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+h1 {
+  margin: 0.4rem 0 0.3rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.subtitle {
+  margin: 0 0 1rem;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.signup-form {
+  display: grid;
+  gap: 0.55rem;
+}
+
+label,
+.role-label {
+  margin: 0.35rem 0 0;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  color: #4b5563;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #c9d5ff;
+  border-radius: 12px;
+  min-height: 42px;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.92rem;
+  color: #111827;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a67de;
+  box-shadow: 0 0 0 3px rgba(74, 103, 222, 0.22);
+}
+
+.role-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.role-switch button {
+  border: 1px solid #c8d3ff;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #334155;
+  min-height: 40px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.role-switch button.active {
+  border-color: #3554d1;
+  color: #1e3a8a;
+  background-color: #eaf0ff;
+}
+
+.submit-btn {
+  margin-top: 0.8rem;
+  min-height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #4a67de 0%, #3554d1 100%);
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 22px rgba(53, 84, 209, 0.28);
+}
+
+.submit-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.error-text,
+.success-text {
+  margin: 0.2rem 0 0;
+  font-size: 0.81rem;
+  font-weight: 600;
+}
+
+.error-text {
+  color: #b91c1c;
+}
+
+.success-text {
+  color: #166534;
+}
+
+.switch-text {
+  margin: 0.25rem 0 0;
+  text-align: center;
+  font-size: 0.83rem;
+  color: #4b5563;
+}
+
+.switch-text a {
+  color: #3554d1;
+  font-weight: 700;
+  text-decoration: none;
+}

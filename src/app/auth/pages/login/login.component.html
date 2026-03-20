@@ -1,0 +1,47 @@
+<div class="login-page">
+  <section class="login-card">
+    <p class="eyebrow">AI Support Platform</p>
+    <h1>Sign in to continue</h1>
+
+    <form (ngSubmit)="onSubmit()" class="login-form">
+      <label for="email">Email</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        autocomplete="email"
+        placeholder="you@company.com"
+        [(ngModel)]="email"
+        required
+      />
+
+      <label for="password">Password</label>
+      <input
+        id="password"
+        name="password"
+        type="password"
+        autocomplete="current-password"
+        placeholder="Enter password"
+        [(ngModel)]="password"
+        required
+      />
+
+      <p class="role-label">Choose access type</p>
+      <div class="role-switch">
+        <button type="button" [class.active]="role === 'customer'" (click)="role = 'customer'">Customer</button>
+        <button type="button" [class.active]="role === 'admin'" (click)="role = 'admin'">Admin</button>
+      </div>
+
+      <button class="submit-btn" type="submit" [disabled]="!canSubmit()">
+        Continue as {{ role === 'admin' ? 'Admin' : 'Customer' }}
+      </button>
+      @if(errorMessage){
+        <p class="error-text">{{ errorMessage }}</p>
+      }
+      <p class="switch-text">
+        New here?
+        <a routerLink="/signup">Create account</a>
+      </p>
+    </form>
+  </section>
+</div>
